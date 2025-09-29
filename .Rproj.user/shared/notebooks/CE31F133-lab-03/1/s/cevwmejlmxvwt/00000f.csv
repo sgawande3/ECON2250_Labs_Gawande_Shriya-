@@ -1,0 +1,2 @@
+"0","#| label: create github token"
+"0","usethis::create_github_token()"
